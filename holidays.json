@@ -1,0 +1,732 @@
+{
+  "schema": 1,
+  "version": "2026.11.26",
+  "generatedAt": "2026-11-26",
+  "note": "由 holiday-data/generate.py 自动生成。数据来源：python-holidays（NYSE/HKEX）、chinese-days（中国法定节假日）。可被 App 内置数据或用户导入覆盖。",
+  "regions": [
+    {
+      "id": "CN",
+      "name": "中国",
+      "note": "法定节假日与调休上班（来源：chinese-days）",
+      "dataVersion": "2026-2027",
+      "dates": [
+        {
+          "date": "2026-01-01",
+          "name": "元旦",
+          "type": "CLOSED"
+        },
+        {
+          "date": "2026-01-02",
+          "name": "元旦",
+          "type": "CLOSED"
+        },
+        {
+          "date": "2026-01-03",
+          "name": "元旦",
+          "type": "CLOSED"
+        },
+        {
+          "date": "2026-01-04",
+          "name": "元旦调休上班",
+          "type": "OPEN"
+        },
+        {
+          "date": "2026-02-14",
+          "name": "春节调休上班",
+          "type": "OPEN"
+        },
+        {
+          "date": "2026-02-15",
+          "name": "春节",
+          "type": "CLOSED"
+        },
+        {
+          "date": "2026-02-16",
+          "name": "春节",
+          "type": "CLOSED"
+        },
+        {
+          "date": "2026-02-17",
+          "name": "春节",
+          "type": "CLOSED"
+        },
+        {
+          "date": "2026-02-18",
+          "name": "春节",
+          "type": "CLOSED"
+        },
+        {
+          "date": "2026-02-19",
+          "name": "春节",
+          "type": "CLOSED"
+        },
+        {
+          "date": "2026-02-20",
+          "name": "春节",
+          "type": "CLOSED"
+        },
+        {
+          "date": "2026-02-21",
+          "name": "春节",
+          "type": "CLOSED"
+        },
+        {
+          "date": "2026-02-22",
+          "name": "春节",
+          "type": "CLOSED"
+        },
+        {
+          "date": "2026-02-23",
+          "name": "春节",
+          "type": "CLOSED"
+        },
+        {
+          "date": "2026-02-28",
+          "name": "春节调休上班",
+          "type": "OPEN"
+        },
+        {
+          "date": "2026-04-04",
+          "name": "清明",
+          "type": "CLOSED"
+        },
+        {
+          "date": "2026-04-05",
+          "name": "清明",
+          "type": "CLOSED"
+        },
+        {
+          "date": "2026-04-06",
+          "name": "清明",
+          "type": "CLOSED"
+        },
+        {
+          "date": "2026-05-01",
+          "name": "劳动节",
+          "type": "CLOSED"
+        },
+        {
+          "date": "2026-05-02",
+          "name": "劳动节",
+          "type": "CLOSED"
+        },
+        {
+          "date": "2026-05-03",
+          "name": "劳动节",
+          "type": "CLOSED"
+        },
+        {
+          "date": "2026-05-04",
+          "name": "劳动节",
+          "type": "CLOSED"
+        },
+        {
+          "date": "2026-05-05",
+          "name": "劳动节",
+          "type": "CLOSED"
+        },
+        {
+          "date": "2026-05-09",
+          "name": "劳动节调休上班",
+          "type": "OPEN"
+        },
+        {
+          "date": "2026-06-19",
+          "name": "端午",
+          "type": "CLOSED"
+        },
+        {
+          "date": "2026-06-20",
+          "name": "端午",
+          "type": "CLOSED"
+        },
+        {
+          "date": "2026-06-21",
+          "name": "端午",
+          "type": "CLOSED"
+        },
+        {
+          "date": "2026-09-20",
+          "name": "国庆节调休上班",
+          "type": "OPEN"
+        },
+        {
+          "date": "2026-09-25",
+          "name": "中秋",
+          "type": "CLOSED"
+        },
+        {
+          "date": "2026-09-26",
+          "name": "中秋",
+          "type": "CLOSED"
+        },
+        {
+          "date": "2026-09-27",
+          "name": "中秋",
+          "type": "CLOSED"
+        },
+        {
+          "date": "2026-10-01",
+          "name": "国庆节",
+          "type": "CLOSED"
+        },
+        {
+          "date": "2026-10-02",
+          "name": "国庆节",
+          "type": "CLOSED"
+        },
+        {
+          "date": "2026-10-03",
+          "name": "国庆节",
+          "type": "CLOSED"
+        },
+        {
+          "date": "2026-10-04",
+          "name": "国庆节",
+          "type": "CLOSED"
+        },
+        {
+          "date": "2026-10-05",
+          "name": "国庆节",
+          "type": "CLOSED"
+        },
+        {
+          "date": "2026-10-06",
+          "name": "国庆节",
+          "type": "CLOSED"
+        },
+        {
+          "date": "2026-10-07",
+          "name": "国庆节",
+          "type": "CLOSED"
+        },
+        {
+          "date": "2026-10-10",
+          "name": "国庆节调休上班",
+          "type": "OPEN"
+        },
+        {
+          "date": "2027-01-01",
+          "name": "元旦",
+          "type": "CLOSED"
+        },
+        {
+          "date": "2027-01-02",
+          "name": "元旦",
+          "type": "CLOSED"
+        },
+        {
+          "date": "2027-01-03",
+          "name": "元旦",
+          "type": "CLOSED"
+        },
+        {
+          "date": "2027-01-31",
+          "name": "春节调休上班",
+          "type": "OPEN"
+        },
+        {
+          "date": "2027-02-05",
+          "name": "春节",
+          "type": "CLOSED"
+        },
+        {
+          "date": "2027-02-06",
+          "name": "春节",
+          "type": "CLOSED"
+        },
+        {
+          "date": "2027-02-07",
+          "name": "春节",
+          "type": "CLOSED"
+        },
+        {
+          "date": "2027-02-08",
+          "name": "春节",
+          "type": "CLOSED"
+        },
+        {
+          "date": "2027-02-09",
+          "name": "春节",
+          "type": "CLOSED"
+        },
+        {
+          "date": "2027-02-10",
+          "name": "春节",
+          "type": "CLOSED"
+        },
+        {
+          "date": "2027-02-11",
+          "name": "春节",
+          "type": "CLOSED"
+        },
+        {
+          "date": "2027-02-12",
+          "name": "春节",
+          "type": "CLOSED"
+        },
+        {
+          "date": "2027-02-13",
+          "name": "春节",
+          "type": "CLOSED"
+        },
+        {
+          "date": "2027-02-14",
+          "name": "春节调休上班",
+          "type": "OPEN"
+        },
+        {
+          "date": "2027-04-03",
+          "name": "清明",
+          "type": "CLOSED"
+        },
+        {
+          "date": "2027-04-04",
+          "name": "清明",
+          "type": "CLOSED"
+        },
+        {
+          "date": "2027-04-05",
+          "name": "清明",
+          "type": "CLOSED"
+        },
+        {
+          "date": "2027-05-01",
+          "name": "劳动节",
+          "type": "CLOSED"
+        },
+        {
+          "date": "2027-05-02",
+          "name": "劳动节",
+          "type": "CLOSED"
+        },
+        {
+          "date": "2027-05-03",
+          "name": "劳动节",
+          "type": "CLOSED"
+        },
+        {
+          "date": "2027-05-04",
+          "name": "劳动节",
+          "type": "CLOSED"
+        },
+        {
+          "date": "2027-05-05",
+          "name": "劳动节",
+          "type": "CLOSED"
+        },
+        {
+          "date": "2027-05-08",
+          "name": "劳动节调休上班",
+          "type": "OPEN"
+        },
+        {
+          "date": "2027-06-09",
+          "name": "端午",
+          "type": "CLOSED"
+        },
+        {
+          "date": "2027-09-15",
+          "name": "中秋",
+          "type": "CLOSED"
+        },
+        {
+          "date": "2027-09-26",
+          "name": "国庆节调休上班",
+          "type": "OPEN"
+        },
+        {
+          "date": "2027-10-01",
+          "name": "国庆节",
+          "type": "CLOSED"
+        },
+        {
+          "date": "2027-10-02",
+          "name": "国庆节",
+          "type": "CLOSED"
+        },
+        {
+          "date": "2027-10-03",
+          "name": "国庆节",
+          "type": "CLOSED"
+        },
+        {
+          "date": "2027-10-04",
+          "name": "国庆节",
+          "type": "CLOSED"
+        },
+        {
+          "date": "2027-10-05",
+          "name": "国庆节",
+          "type": "CLOSED"
+        },
+        {
+          "date": "2027-10-06",
+          "name": "国庆节",
+          "type": "CLOSED"
+        },
+        {
+          "date": "2027-10-07",
+          "name": "国庆节",
+          "type": "CLOSED"
+        },
+        {
+          "date": "2027-10-09",
+          "name": "国庆节调休上班",
+          "type": "OPEN"
+        }
+      ]
+    },
+    {
+      "id": "HK",
+      "name": "中国香港（港股）",
+      "note": "HKEX 休市日与半日市（来源：python-holidays）",
+      "dataVersion": "2026-2027",
+      "dates": [
+        {
+          "date": "2026-01-01",
+          "name": "一月一日",
+          "type": "CLOSED"
+        },
+        {
+          "date": "2026-02-16",
+          "name": "農曆年初一的前一日（半日交易日）",
+          "type": "EARLY_CLOSE"
+        },
+        {
+          "date": "2026-02-17",
+          "name": "農曆年初一",
+          "type": "CLOSED"
+        },
+        {
+          "date": "2026-02-18",
+          "name": "農曆年初二",
+          "type": "CLOSED"
+        },
+        {
+          "date": "2026-02-19",
+          "name": "農曆年初三",
+          "type": "CLOSED"
+        },
+        {
+          "date": "2026-04-03",
+          "name": "耶穌受難節",
+          "type": "CLOSED"
+        },
+        {
+          "date": "2026-04-06",
+          "name": "清明節翌日",
+          "type": "CLOSED"
+        },
+        {
+          "date": "2026-04-07",
+          "name": "復活節星期一翌日",
+          "type": "CLOSED"
+        },
+        {
+          "date": "2026-05-01",
+          "name": "勞動節",
+          "type": "CLOSED"
+        },
+        {
+          "date": "2026-05-25",
+          "name": "佛誕翌日",
+          "type": "CLOSED"
+        },
+        {
+          "date": "2026-06-19",
+          "name": "端午節",
+          "type": "CLOSED"
+        },
+        {
+          "date": "2026-07-01",
+          "name": "香港特別行政區成立紀念日",
+          "type": "CLOSED"
+        },
+        {
+          "date": "2026-10-01",
+          "name": "國慶日",
+          "type": "CLOSED"
+        },
+        {
+          "date": "2026-10-19",
+          "name": "重陽節翌日",
+          "type": "CLOSED"
+        },
+        {
+          "date": "2026-12-24",
+          "name": "平安夜（半日交易日）",
+          "type": "EARLY_CLOSE"
+        },
+        {
+          "date": "2026-12-25",
+          "name": "聖誕節",
+          "type": "CLOSED"
+        },
+        {
+          "date": "2026-12-31",
+          "name": "新年前夕（半日交易日）",
+          "type": "EARLY_CLOSE"
+        },
+        {
+          "date": "2027-01-01",
+          "name": "一月一日",
+          "type": "CLOSED"
+        },
+        {
+          "date": "2027-02-05",
+          "name": "農曆年初一的前一日（半日交易日）",
+          "type": "EARLY_CLOSE"
+        },
+        {
+          "date": "2027-02-08",
+          "name": "農曆年初三",
+          "type": "CLOSED"
+        },
+        {
+          "date": "2027-02-09",
+          "name": "農曆年初四",
+          "type": "CLOSED"
+        },
+        {
+          "date": "2027-03-26",
+          "name": "耶穌受難節",
+          "type": "CLOSED"
+        },
+        {
+          "date": "2027-03-29",
+          "name": "復活節星期一",
+          "type": "CLOSED"
+        },
+        {
+          "date": "2027-04-05",
+          "name": "清明節",
+          "type": "CLOSED"
+        },
+        {
+          "date": "2027-05-13",
+          "name": "佛誕",
+          "type": "CLOSED"
+        },
+        {
+          "date": "2027-06-09",
+          "name": "端午節",
+          "type": "CLOSED"
+        },
+        {
+          "date": "2027-07-01",
+          "name": "香港特別行政區成立紀念日",
+          "type": "CLOSED"
+        },
+        {
+          "date": "2027-09-16",
+          "name": "中秋節翌日",
+          "type": "CLOSED"
+        },
+        {
+          "date": "2027-10-01",
+          "name": "國慶日",
+          "type": "CLOSED"
+        },
+        {
+          "date": "2027-10-08",
+          "name": "重陽節",
+          "type": "CLOSED"
+        },
+        {
+          "date": "2027-12-24",
+          "name": "平安夜（半日交易日）",
+          "type": "EARLY_CLOSE"
+        },
+        {
+          "date": "2027-12-27",
+          "name": "聖誕節後第一個周日",
+          "type": "CLOSED"
+        },
+        {
+          "date": "2027-12-31",
+          "name": "新年前夕（半日交易日）",
+          "type": "EARLY_CLOSE"
+        }
+      ]
+    },
+    {
+      "id": "US",
+      "name": "美国（美股）",
+      "note": "NYSE 休市日与半日市（来源：python-holidays）",
+      "dataVersion": "2026-2028",
+      "dates": [
+        {
+          "date": "2026-01-01",
+          "name": "New Year's Day",
+          "type": "CLOSED"
+        },
+        {
+          "date": "2026-01-19",
+          "name": "Martin Luther King Jr. Day",
+          "type": "CLOSED"
+        },
+        {
+          "date": "2026-02-16",
+          "name": "Washington's Birthday",
+          "type": "CLOSED"
+        },
+        {
+          "date": "2026-04-03",
+          "name": "Good Friday",
+          "type": "CLOSED"
+        },
+        {
+          "date": "2026-05-25",
+          "name": "Memorial Day",
+          "type": "CLOSED"
+        },
+        {
+          "date": "2026-06-19",
+          "name": "Juneteenth National Independence Day",
+          "type": "CLOSED"
+        },
+        {
+          "date": "2026-07-03",
+          "name": "Independence Day (observed)",
+          "type": "CLOSED"
+        },
+        {
+          "date": "2026-09-07",
+          "name": "Labor Day",
+          "type": "CLOSED"
+        },
+        {
+          "date": "2026-11-26",
+          "name": "Thanksgiving Day",
+          "type": "CLOSED"
+        },
+        {
+          "date": "2026-11-27",
+          "name": "Day after Thanksgiving Day (markets close at 1:00pm)",
+          "type": "EARLY_CLOSE"
+        },
+        {
+          "date": "2026-12-24",
+          "name": "Christmas Eve (markets close at 1:00pm)",
+          "type": "EARLY_CLOSE"
+        },
+        {
+          "date": "2026-12-25",
+          "name": "Christmas Day",
+          "type": "CLOSED"
+        },
+        {
+          "date": "2027-01-01",
+          "name": "New Year's Day",
+          "type": "CLOSED"
+        },
+        {
+          "date": "2027-01-18",
+          "name": "Martin Luther King Jr. Day",
+          "type": "CLOSED"
+        },
+        {
+          "date": "2027-02-15",
+          "name": "Washington's Birthday",
+          "type": "CLOSED"
+        },
+        {
+          "date": "2027-03-26",
+          "name": "Good Friday",
+          "type": "CLOSED"
+        },
+        {
+          "date": "2027-05-31",
+          "name": "Memorial Day",
+          "type": "CLOSED"
+        },
+        {
+          "date": "2027-06-18",
+          "name": "Juneteenth National Independence Day (observed)",
+          "type": "CLOSED"
+        },
+        {
+          "date": "2027-07-05",
+          "name": "Independence Day (observed)",
+          "type": "CLOSED"
+        },
+        {
+          "date": "2027-09-06",
+          "name": "Labor Day",
+          "type": "CLOSED"
+        },
+        {
+          "date": "2027-11-25",
+          "name": "Thanksgiving Day",
+          "type": "CLOSED"
+        },
+        {
+          "date": "2027-11-26",
+          "name": "Day after Thanksgiving Day (markets close at 1:00pm)",
+          "type": "EARLY_CLOSE"
+        },
+        {
+          "date": "2027-12-24",
+          "name": "Christmas Day (observed)",
+          "type": "CLOSED"
+        },
+        {
+          "date": "2028-01-17",
+          "name": "Martin Luther King Jr. Day",
+          "type": "CLOSED"
+        },
+        {
+          "date": "2028-02-21",
+          "name": "Washington's Birthday",
+          "type": "CLOSED"
+        },
+        {
+          "date": "2028-04-14",
+          "name": "Good Friday",
+          "type": "CLOSED"
+        },
+        {
+          "date": "2028-05-29",
+          "name": "Memorial Day",
+          "type": "CLOSED"
+        },
+        {
+          "date": "2028-06-19",
+          "name": "Juneteenth National Independence Day",
+          "type": "CLOSED"
+        },
+        {
+          "date": "2028-07-03",
+          "name": "Day before Independence Day (markets close at 1:00pm)",
+          "type": "EARLY_CLOSE"
+        },
+        {
+          "date": "2028-07-04",
+          "name": "Independence Day",
+          "type": "CLOSED"
+        },
+        {
+          "date": "2028-09-04",
+          "name": "Labor Day",
+          "type": "CLOSED"
+        },
+        {
+          "date": "2028-11-23",
+          "name": "Thanksgiving Day",
+          "type": "CLOSED"
+        },
+        {
+          "date": "2028-11-24",
+          "name": "Day after Thanksgiving Day (markets close at 1:00pm)",
+          "type": "EARLY_CLOSE"
+        },
+        {
+          "date": "2028-12-25",
+          "name": "Christmas Day",
+          "type": "CLOSED"
+        }
+      ]
+    }
+  ]
+}
