@@ -35,11 +35,14 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          if git diff --quiet holidays.json; then
+          # GitHub 会在仓库 60 天无活动时自动禁用定时任务。
+          # 每次运行都更新 .last-check，保证每月都有一次提交，避免工作流被禁用。
+          date -u +%Y-%m-%dT%H:%M:%SZ > .last-check
+          git add .last-check holidays.json
+          if git diff --cached --quiet; then
             echo "数据无变化，跳过提交"
           else
-            git add holidays.json
-            git commit -m "chore: update holiday data $(date -u +%F)"
+            git commit -m "chore: monthly holiday data check $(date -u +%F)"
             git push
           fi
 
