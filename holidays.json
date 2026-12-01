@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "version": "2026.11.26",
-  "generatedAt": "2026-11-26",
+  "version": "2026.12.01",
+  "generatedAt": "2026-12-01",
   "note": "由 holiday-data/generate.py 自动生成。数据来源：python-holidays（NYSE/HKEX）、chinese-days（中国法定节假日）。可被 App 内置数据或用户导入覆盖。",
   "regions": [
     {
